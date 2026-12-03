@@ -1,6 +1,6 @@
 import type { ComponentType } from 'react'
 
-import { BeforeAfter, Chip, Figure, Footer, Header, Mark } from './kit'
+import { BeforeAfter, Chip, Figure, Footer, Header, Mark, Shot } from './kit'
 import { sites } from '#/lib/sites'
 import { m } from '#/paraglide/messages'
 import { site } from '#/site'
@@ -11,6 +11,13 @@ import { site } from '#/site'
 // and reuse the `m.*` labels the real UI shows. Tooling, docs and refactor
 // releases get none. `previews.test.ts` checks every key is a real release.
 export const previews: Record<string, ComponentType> = {
+  '0.4.0': () => (
+    <Figure>
+      <Shot>
+        <Reel prefix="scan" />
+      </Shot>
+    </Figure>
+  ),
   '0.3.0': () => (
     <Figure>
       <BeforeAfter
@@ -59,10 +66,11 @@ export const previews: Record<string, ComponentType> = {
 }
 
 // The home page's hostname reel, frozen on one site.
-function Reel() {
+function Reel({ prefix = 'gas' }: { prefix?: string }) {
   return (
     <div className="flex-1 px-3 py-4 font-mono text-base font-medium">
-      gas<span className="text-muted-foreground">.puuid.com</span>
+      {prefix}
+      <span className="text-muted-foreground">.puuid.com</span>
     </div>
   )
 }

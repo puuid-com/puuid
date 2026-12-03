@@ -79,6 +79,13 @@ export const sites: Array<Site> = [
     alias: 'rmplnr.com',
   },
   {
+    prefix: 'scan',
+    name: 'Scan',
+    description:
+      'Paste an image to read every QR code and Code 128 barcode in it.',
+    repo: 'scan',
+  },
+  {
     prefix: 'timeline',
     name: 'tlmkr',
     description:

@@ -8,6 +8,12 @@ Every change bumps `version` in `package.json` and adds an entry here, newest fi
 
 Visible changes also get a picture on the changelog page: add the version to `previews` in `src/components/changelog/previews.tsx`.
 
+## [0.4.0] - 2026-12-02
+
+### Added
+
+- scan.puuid.com, a barcode reader for QR codes and Code 128 barcodes in a pasted image, is listed.
+
 ## [0.3.0] - 2026-11-18
 
 ### Added
