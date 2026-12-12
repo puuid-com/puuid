@@ -29,6 +29,7 @@ export const sites: Array<Site> = [
     name: 'Budget',
     description:
       'Track spending by category and follow recurring income and expenses.',
+    repo: 'budget',
   },
   {
     prefix: 'cineplex',

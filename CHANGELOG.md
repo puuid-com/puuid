@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.5.0] - 2026-12-11
+
+### Changed
+
+- Budget, now at budget.puuid.com, links to its source code.
+
 ## [0.4.1] - 2026-12-05
 
 ### Changed

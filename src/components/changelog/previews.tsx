@@ -11,6 +11,21 @@ import { site } from '#/site'
 // and reuse the `m.*` labels the real UI shows. Tooling, docs and refactor
 // releases get none. `previews.test.ts` checks every key is a real release.
 export const previews: Record<string, ComponentType> = {
+  '0.5.0': () => (
+    <Figure>
+      <BeforeAfter
+        before={<Reel prefix="budget" />}
+        after={
+          <div className="flex items-center">
+            <Reel prefix="budget" />
+            <span className="px-3 font-mono text-muted-foreground underline decoration-dotted underline-offset-4">
+              {m.carousel_source()}
+            </span>
+          </div>
+        }
+      />
+    </Figure>
+  ),
   '0.4.0': () => (
     <Figure>
       <Shot>
