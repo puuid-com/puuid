@@ -11,6 +11,17 @@ import { site } from '#/site'
 // and reuse the `m.*` labels the real UI shows. Tooling, docs and refactor
 // releases get none. `previews.test.ts` checks every key is a real release.
 export const previews: Record<string, ComponentType> = {
+  '0.6.0': () => (
+    <Figure>
+      <BeforeAfter
+        className="grid gap-1 px-3 py-4"
+        before={<Listing name="Plein" />}
+        after={
+          <Listing name={sites.find((entry) => entry.prefix === 'gas')?.name} />
+        }
+      />
+    </Figure>
+  ),
   '0.5.0': () => (
     <Figure>
       <BeforeAfter
@@ -87,5 +98,17 @@ function Reel({ prefix = 'gas' }: { prefix?: string }) {
       {prefix}
       <span className="text-muted-foreground">.puuid.com</span>
     </div>
+  )
+}
+
+// The gas site's hostname with the name listed for it.
+function Listing({ name }: { name?: string }) {
+  return (
+    <>
+      <span className="font-mono text-base font-medium">
+        gas<span className="text-muted-foreground">.puuid.com</span>
+      </span>
+      <span>{name}</span>
+    </>
   )
 }

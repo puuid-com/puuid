@@ -46,7 +46,7 @@ export const sites: Array<Site> = [
   },
   {
     prefix: 'gas',
-    name: 'Plein',
+    name: 'Gas',
     description: 'Real-time gas prices across Québec, nearest to you first.',
     repo: 'gas',
   },

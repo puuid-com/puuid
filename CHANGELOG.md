@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.0] - 2026-12-13
+
+### Changed
+
+- The gas price site at gas.puuid.com is listed as Gas, its new name. It was called Plein.
+
 ## [0.5.0] - 2026-12-11
 
 ### Changed
