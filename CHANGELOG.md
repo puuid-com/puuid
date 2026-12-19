@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1] - 2026-12-18
+
+### Fixed
+
+- The carousel keeps its destination while you hover over it or keep its link focused.
+- Expanding a changelog list that starts at zero preserves its numbering.
+
 ## [0.6.0] - 2026-12-13
 
 ### Changed

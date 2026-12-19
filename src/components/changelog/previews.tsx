@@ -11,6 +11,14 @@ import { site } from '#/site'
 // and reuse the `m.*` labels the real UI shows. Tooling, docs and refactor
 // releases get none. `previews.test.ts` checks every key is a real release.
 export const previews: Record<string, ComponentType> = {
+  '0.6.1': () => (
+    <Figure>
+      <BeforeAfter
+        before={<Reel prefix="list" />}
+        after={<Reel prefix="gas" />}
+      />
+    </Figure>
+  ),
   '0.6.0': () => (
     <Figure>
       <BeforeAfter

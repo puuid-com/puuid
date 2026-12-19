@@ -29,6 +29,8 @@ export function DomainCarousel() {
   const [rotating, setRotating] = useState(true)
   const [hovering, setHovering] = useState(false)
 
+  const [focused, setFocused] = useState(false)
+
   const positionRef = useRef(position)
   positionRef.current = position
 
@@ -47,12 +49,12 @@ export function DomainCarousel() {
     setPosition(current + delta)
   }, [])
 
-  // Auto-rotate until the visitor takes over, and hold while hovered.
+  // Auto-rotate until the visitor takes over, and hold while hovered or focused.
   useEffect(() => {
-    if (!rotating || hovering) return
+    if (!rotating || hovering || focused) return
     const timer = window.setInterval(() => step(1), ROTATE_MS)
     return () => window.clearInterval(timer)
-  }, [rotating, hovering, step])
+  }, [rotating, hovering, focused, step])
 
   // Up/down anywhere on the page moves the carousel.
   useEffect(() => {
@@ -85,8 +87,8 @@ export function DomainCarousel() {
         href={siteUrl(active)}
         aria-label={`${active.prefix}.${ROOT_DOMAIN} — ${active.name}. ${active.description}`}
         className="group/link block w-full focus-visible:outline-none"
-        onFocus={() => setHovering(true)}
-        onBlur={() => setHovering(false)}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
       >
         <span
           className={cn(
