@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.2] - 2026-12-18
+
+### Changed
+
+- Changelog lists continue from their original number when expanded.
+
 ## [0.6.1] - 2026-12-18
 
 ### Fixed

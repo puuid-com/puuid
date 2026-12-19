@@ -1,7 +1,7 @@
 {
   "name": "puuid",
   "private": true,
-  "version": "0.6.1",
+  "version": "0.6.2",
   "type": "module",
   "packageManager": "bun@1.4.2",
   "imports": {
