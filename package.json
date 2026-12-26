@@ -1,7 +1,7 @@
 {
   "name": "puuid",
   "private": true,
-  "version": "0.6.2",
+  "version": "0.6.3",
   "type": "module",
   "packageManager": "bun@1.4.2",
   "imports": {
@@ -59,6 +59,7 @@
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.66.0",
     "@inlang/paraglide-js": "^2.29.3",
+    "@inlang/plugin-message-format": "^4.6.4",
     "@rolldown/plugin-babel": "^0.3.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tanstack/devtools-event-client": "^0.5.1",

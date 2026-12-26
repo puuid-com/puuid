@@ -8,6 +8,7 @@
   ],
   "project": ["src/**/*.{ts,tsx,css}"],
   "ignoreDependencies": [
+    "@inlang/plugin-message-format",
     "@tanstack/query-db-collection",
     "@tanstack/react-db",
     "@tanstack/react-form",
