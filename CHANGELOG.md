@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.7.0] - 2026-12-27
+
+### Changed
+
+- Cineplex, the seat availability site at cineplex.puuid.com, links to its source code.
+
 ## [0.6.4] - 2026-12-25
 
 ### Fixed

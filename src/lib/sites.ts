@@ -36,6 +36,7 @@ export const sites: Array<Site> = [
     name: 'Cineplex',
     description:
       'Three days of premium-format seat availability across Montréal.',
+    repo: 'cineplex',
   },
   {
     prefix: 'editor',
