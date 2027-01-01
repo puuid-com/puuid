@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.8.0] - 2027-01-01
+
+### Added
+
+- Trips, a site to plan trips and see them on a globe, at trips.puuid.com.
+
 ## [0.7.0] - 2026-12-27
 
 ### Changed

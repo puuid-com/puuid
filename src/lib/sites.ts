@@ -95,6 +95,12 @@ export const sites: Array<Site> = [
     alias: 'tlmkr.com',
   },
   {
+    prefix: 'trips',
+    name: 'Trips',
+    description: 'Plan trips day by day and see them on a globe.',
+    repo: 'trips',
+  },
+  {
     prefix: 'url',
     name: 'URL Decoder',
     description:
